@@ -1,2 +1,3 @@
 ### mesaj fonksiyonları
-[add_messagebox](https://github.com/TilPark/tilpark/wiki/add_messagebox())
+[add_messagebox()](https://github.com/TilPark/tilpark/wiki/add_messagebox())
+[get_messagebox()](https://github.com/TilPark/tilpark/wiki/get_messagebox())
