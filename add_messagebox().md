@@ -48,3 +48,5 @@ else
    echo 'mesaj gönderilemedi';
 }
 </pre>
+
+> _bu fonksiyon [user_helper.php](https://github.com/TilPark/tilpark/blob/master/application/helpers/user_helper.php) sayfasında._
