@@ -1,8 +1,9 @@
+# add_messagebox()
 Bu fonksiyon ile yeni mesaj eklemesi yapabilirsiniz. Fonksiyon birden fazla amaç için kullanılmaktadır. Yeni mesaj açmak, yeni görev atamak veya mesajları ve görevleri cevaplamak için kullanılabilir.
 
-*** yeni bir mesaj eklemek için
+**yeni bir mesaj eklemek için** <br />
 Aşağıdaki kod örneği ile yeni bir mesaj eklemesi yapabilirsiniz. Bu fonksiyon doğru çalışacaktır ve sonuç olarak son eklenen mesajın ID numarasını verecektir.
- #+BEGIN_EXAMPLE
+<pre>
 $message['sender_user_id'] = get_the_current_user('id'); // gönderen kullanici ID
 $message['receiver_user_id'] = '29'; // alici kullanici ID
 $message['title'] = 'Mesaj Başlığı';
@@ -16,19 +17,19 @@ else
 {
    echo 'mesaj gönderilemedi';
 }
-#+END_EXAMPLE
+</pre>
 
-*** bir mesajı cevaplamak için
+**bir mesajı cevaplamak için** <br />
 Eğer bir mesaja cevap mesajı yazmak istiyorsanız yek yapmanız gereken =$message['messagebox_id']= değerini göndermektedir. 
-#+BEGIN_EXAMPLE
+<pre>
 $message['messagebox_id'] = $message_id;
-#+END_EXAMPLE
+</pre>
 
 
 
-** yeni bir görev göndermek
-Yeni görev ataması yani görev göndermek mesaj gönderme ile birebir aynıdır. Fakat görevin başlama ve bitirme tarihini belirtmemiz gerekiyor. Ayrıca =type= değişkeninin değerine ='task'= ekleyerek mesajın türünü görev olarak bildirmemiz gerekiyor.
- #+BEGIN_EXAMPLE
+**yeni bir görev göndermek** <br />
+Yeni görev ataması yani görev göndermek mesaj gönderme ile birebir aynıdır. Fakat görevin başlama ve bitirme tarihini belirtmemiz gerekiyor. Ayrıca `type` değişkeninin değerine `'task'` ekleyerek mesajın türünü görev olarak bildirmemiz gerekiyor.
+<pre>
 $message['type'] = 'task'; // mesaj türünün görev olduğunu bildirelim
 $message['sender_user_id'] = get_the_current_user('id'); // gönderen kullanici ID
 $message['receiver_user_id'] = '29'; // alici kullanici ID
@@ -46,4 +47,4 @@ else
 {
    echo 'mesaj gönderilemedi';
 }
-#+END_EXAMPLE
+</pre>
