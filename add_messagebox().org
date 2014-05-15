@@ -1,0 +1,11 @@
+Bu fonksiyon ile yeni mesaj eklemesi yapabilirsiniz. Fonksiyon birden fazla amaç için kullanılmaktadır. Yeni mesaj açmak, yeni görev atamak veya mesajları ve görevleri cevaplamak için kullanılabilir.
+
+*** yeni bir mesaj eklemek için
+=
+<?php 
+$message['sender_user_id'] = get_the_current_user('id'); // gönderen kullanici ID
+$message['receiver_user_id'] = '29'; // alici kullanici ID
+$message['title'] = 'Mesaj Başlığı';
+$message['content'] = 'Mesaj metni buraya yazılacak';
+?>
+=
