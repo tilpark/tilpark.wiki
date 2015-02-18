@@ -1,1 +1,1 @@
-deneme
+get_product() fonksiyonu isminden anlaşılacağı gibi stok kartlarını çağırmaktadır. get_product() fonksiyonu 
