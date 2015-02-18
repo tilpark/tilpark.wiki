@@ -1,5 +1,5 @@
 ### Stok Kartı Fonksiyonları
-* [get_product()](https://github.com/TilPark/tilpark/wiki/product:-get_product()) // okunmamış mesajların sayısını döndürür
+* [get_product()](https://github.com/TilPark/tilpark/wiki/product:-get_product()) // Bir stok kartını çağırır
 
 
 
