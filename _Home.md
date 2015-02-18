@@ -1,3 +1,7 @@
+### Stok Kartı Fonksiyonları
+* [get_product()](https://github.com/TilPark/tilpark/wiki/product:-get_product()) // okunmamış mesajların sayısını döndürür
+
+
 
 ### kullanıcı fonksiyonları
 * [is_admin()](https://github.com/TilPark/tilpark/wiki/is_admin()) // okunmamış mesajların sayısını döndürür
